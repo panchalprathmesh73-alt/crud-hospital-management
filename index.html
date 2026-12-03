@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="topbar">
+            <div class="brand-mark" aria-hidden="true">
+                <span>+</span>
+            </div>
+            <div>
+                <p class="eyebrow">Medical dashboard</p>
+                <h1>Hospital Management</h1>
+            </div>
+        </header>
+
+        <section class="dashboard">
+            <aside class="form-panel">
+                <div class="panel-heading">
+                    <p class="eyebrow">Patient intake</p>
+                    <h2>Registration Form</h2>
+                </div>
+
+                <form id="patientForm">
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="fname">First name</label>
+                            <input type="text" id="fname" placeholder="Enter first name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="mname">Middle name</label>
+                            <input type="text" id="mname" placeholder="Enter middle name">
+                        </div>
+
+                        <div class="field">
+                            <label for="lname">Last name</label>
+                            <input type="text" id="lname" placeholder="Enter last name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="name@example.com" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="contact">Contact number</label>
+                            <input type="tel" id="contact" placeholder="+91 98765 43210" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" placeholder="Age" min="1" max="120" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="gender">Gender</label>
+                            <select id="gender" required>
+                                <option value="">Select gender</option>
+                                <option>Male</option>
+                                <option>Female</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="adate">Appointment date</label>
+                            <input type="date" id="adate" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="submitbtn" class="button button-primary">
+                        <span aria-hidden="true">+</span> Add patient
+                    </button>
+                    <button type="button" id="updatebtn" class="button button-success is-hidden">
+                        Update patient
+                    </button>
+                </form>
+            </aside>
+
+            <section class="table-panel">
+                <div class="panel-heading table-heading">
+                    <div>
+                        <p class="eyebrow">Today’s directory</p>
+                        <h2>Patient Details</h2>
+                    </div>
+                    <span id="patientCount" class="patient-count"></span>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Patient</th>
+                                <th>Email</th>
+                                <th>Contact</th>
+                                <th>Age</th>
+                                <th>Gender</th>
+                                <th>Appointment</th>
+                                <th><span class="sr-only">Actions</span></th>
+                            </tr>
+                        </thead>
+                        <tbody id="patientContainer"></tbody>
+                    </table>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
